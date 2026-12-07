@@ -1,0 +1,81 @@
+* {
+    padding: 0;
+    margin: 0;
+    color: #fff;
+}
+
+header {
+    background-color: none;
+    padding: 1em;
+    position: sticky;
+    top: 0;
+}
+
+.header-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    font-size: 1.5em;
+    text-transform: uppercase;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5em;
+}
+
+nav li {
+    list-style: none;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+p {
+    font-size: 1em;
+    line-height: 1.2em;
+    margin-bottom: 1em;
+}
+
+.background-image {
+    top: 0;
+    z-index: -1;
+    position: absolute;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    width: auto;
+}
+
+.introduction-section {
+    background-color: none;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    bottom: 10%;
+    padding: 2em;
+    width: 40%;
+}
+
+.introduction-section h1 {
+    font-size: 3em;
+    margin-bottom: 0.5em;
+}
+
+button {
+    background-color: #fff;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    padding: 0.7em 1em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    cursor: pointer;
+    text-transform: uppercase;
+    width: 200px;
+}

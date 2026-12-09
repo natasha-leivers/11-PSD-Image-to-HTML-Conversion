@@ -184,7 +184,38 @@ button {
     .services-and-button {
         grid-column: 1/1;
     }
+}
 
+/* About Section */
+
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1em;
+    margin: 10% 10% auto;
+}
+
+.about-description {
+    grid-column: 2/4;
+}
+
+.about-description button {}
+
+@media (max-width:768px) {
+
+    .about-description button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 425px) {
+    .about-section {
+        grid-template-columns: 1fr;
+    }
+
+    .about-description {
+        grid-column: 1/1;
+    }
 }
 
 /* Contact Section */

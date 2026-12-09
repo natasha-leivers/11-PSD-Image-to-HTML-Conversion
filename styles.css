@@ -62,12 +62,17 @@ body {
     background-color: #1a1d24;
 }
 
-.home {
-    background-image: url('Images/hero-image.jpg');
-}
-
-.contact {
-    background-image: url('Images/contact-page-image.jpg');
+button {
+    background-color: #fff;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    padding: 1em;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    cursor: pointer;
+    text-transform: uppercase;
+    width: 200px;
 }
 
 .background-image {
@@ -78,6 +83,12 @@ body {
     position: fixed;
     top: 0;
     z-index: -1;
+}
+
+/* Home Section */
+
+.home {
+    background-image: url('Images/hero-image.jpg');
 }
 
 .introduction-section {
@@ -94,18 +105,7 @@ body {
     margin-bottom: 0.5em;
 }
 
-button {
-    background-color: #fff;
-    color: #000;
-    font-weight: bold;
-    border: none;
-    padding: 1em;
-    margin-top: 1em;
-    margin-bottom: 1em;
-    cursor: pointer;
-    text-transform: uppercase;
-    width: 200px;
-}
+/* Portfolio Section */
 
 .gallery-grid {
     margin: clamp(2%, 5%, 10%);
@@ -127,4 +127,68 @@ button {
     height: auto;
     aspect-ratio: 1 / 1;
     object-fit: cover;
+}
+
+/* Services Section */
+
+.services-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1em;
+    margin: 10% 10% auto;
+}
+
+.services-and-button {
+    grid-column: 2/4;
+}
+
+.services-and-button button {
+    display: inline;
+    float: right;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+    border-bottom: #fff solid;
+}
+
+@media (max-width:768px) {
+    .services-section {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    .services-and-button {
+        grid-column: 2/3;
+    }
+
+    .services-and-button button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 425px) {
+    .services-section {
+        grid-template-columns: 1fr;
+    }
+
+    .services {
+        grid-template-columns: 1fr;
+    }
+
+    .services-and-button {
+        grid-column: 1/1;
+    }
+
+}
+
+/* Contact Section */
+
+.contact {
+    background-image: url('Images/contact-page-image.jpg');
 }

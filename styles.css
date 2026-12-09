@@ -4,6 +4,23 @@
     color: #fff;
 }
 
+@font-face {
+    font-family: Roboto;
+    src: url(Roboto-Regular.ttf);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a {
+    font-family: Roboto;
+    font-weight: normal;
+}
+
 header {
     background-color: none;
     padding: 1em;
@@ -91,13 +108,23 @@ button {
 }
 
 .gallery-grid {
+    margin: clamp(2%, 5%, 10%);
+
+    --gap: 1rem;
+    --min-col-width: 300px;
+    --max-cols: 4;
+
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: var(--gap);
+    grid-template-columns: repeat(auto-fit,
+            minmax(max(var(--min-col-width),
+                    calc((100% - (var(--gap) * (var(--max-cols) - 1))) / var(--max-cols))),
+                1fr));
 }
 
-gallery-grid img {
-    width: 20px;
-    height: 20px;
+.gallery-grid img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
-    margin-bottom: 1em;
 }

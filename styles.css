@@ -199,8 +199,6 @@ button {
     grid-column: 2/4;
 }
 
-.about-description button {}
-
 @media (max-width:768px) {
 
     .about-description button {
@@ -221,5 +219,58 @@ button {
 /* Contact Section */
 
 .contact {
+    background-color: #000;
     background-image: url('Images/contact-page-image.jpg');
+}
+
+.contact-section {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin: 10% 10% auto;
+}
+
+.contact-section h1 {
+    text-transform: uppercase;
+}
+
+.contact-section form {
+    background-color: #1a1d24;
+    display: flex;
+    flex-direction: column;
+    padding: 2em;
+}
+
+.contact-section form label {
+    font-family: Roboto;
+    padding-top: 1em;
+}
+
+.contact-section form input {
+    padding: 1em;
+    background-color: #1a1d24;
+    border: #fff solid;
+    border-width: 0.1em;
+}
+
+.contact-section form button {
+    align-self: flex-end;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    font-size: 3em
+}
+
+.social-icons a:hover {
+    cursor: pointer;
+}
+
+@media (max-width:768px) {
+
+    .contact-section form button {
+        width: 100%;
+    }
 }

@@ -7,7 +7,6 @@
 header {
     background-color: none;
     padding: 1em;
-    position: sticky;
     top: 0;
 }
 
@@ -42,24 +41,35 @@ p {
     margin-bottom: 1em;
 }
 
+body {
+    background-color: #1a1d24;
+}
+
+.home {
+    background-image: url('Images/hero-image.jpg');
+}
+
+.contact {
+    background-image: url('Images/contact-page-image.jpg');
+}
+
 .background-image {
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    width: 100%;
+    position: fixed;
     top: 0;
     z-index: -1;
-    position: absolute;
-    background-size: cover;
-    background-position: center;
-    height: 100vh;
-    width: auto;
 }
 
 .introduction-section {
-    background-color: none;
     display: flex;
     flex-direction: column;
     position: absolute;
-    bottom: 10%;
-    padding: 2em;
-    width: 40%;
+    bottom: 20%;
+    padding: 4em;
+    width: 30%;
 }
 
 .introduction-section h1 {
@@ -72,10 +82,22 @@ button {
     color: #000;
     font-weight: bold;
     border: none;
-    padding: 0.7em 1em;
+    padding: 1em;
     margin-top: 1em;
     margin-bottom: 1em;
     cursor: pointer;
     text-transform: uppercase;
     width: 200px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+gallery-grid img {
+    width: 20px;
+    height: 20px;
+    object-fit: cover;
+    margin-bottom: 1em;
 }

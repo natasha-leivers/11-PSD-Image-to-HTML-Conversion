@@ -68,6 +68,7 @@ header {
     font-size: 1.5em;
     text-transform: uppercase;
     margin-right: 1rem;
+    cursor: default;
 }
 
 nav ul {
@@ -88,12 +89,27 @@ nav ul {
 nav a {
     display: block;
     text-decoration: none;
-    background-color: #3b322ad0;
+    background-color: rgba(59, 50, 42, 0.816);
     padding: 0.6rem 1.5rem;
     border: white solid;
     border-width: 0.1rem;
     font-weight: 300;
     letter-spacing: 0.03rem;
+}
+
+nav a:hover {
+    background-color: rgba(97, 82, 69, 0.816);
+    transition: 0.3s;
+}
+
+.big-heading {
+    margin-top: 2rem;
+    font-size: 3.5rem;
+}
+
+.small-heading {
+    font-size: 1.5rem;
+    text-transform: uppercase;
 }
 
 p {
@@ -105,6 +121,10 @@ p {
 }
 
 body {
+    background-color: black;
+}
+
+.background-colour {
     background-color: #1a1d24;
 }
 
@@ -118,10 +138,28 @@ button {
     font-size: 0.9rem;
     border: none;
     padding: 0.8rem;
-    margin-bottom: 1em;
+    margin: 1em 0;
     cursor: pointer;
     text-transform: uppercase;
+    max-width: 100%;
+}
+
+.introduction-section button,
+.services-section button {
     width: 250px;
+}
+
+.about-section button {
+    width: 400px;
+}
+
+.contact-section button {
+    width: 180px;
+}
+
+button:hover {
+    background-color: rgba(190, 190, 190, 0.816);
+    transition: 0.3s;
 }
 
 .background-image {
@@ -262,13 +300,6 @@ button {
     grid-column: 2/4;
 }
 
-@media (max-width:768px) {
-
-    .about-description button {
-        width: 100%;
-    }
-}
-
 @media (max-width: 425px) {
     .about-section {
         grid-template-columns: 1fr;
@@ -282,8 +313,8 @@ button {
 /* Contact Section */
 
 .contact {
-    background-color: #000;
     background-image: url('Images/contact-page-image.jpg');
+    opacity: 30%;
 }
 
 .contact-section {
